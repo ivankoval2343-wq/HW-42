@@ -1,0 +1,42 @@
+.kubik_block{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    transform: translateY(200px);
+
+
+}
+.kubik{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    animation: kubikOleksandraLogvivenko 3s linear alternate infinite;
+}
+@keyframes kubikOleksandraLogvivenko{
+    0% {
+        transform: translate(0, 0);
+        background-color: aqua;
+        width: 50px;
+    }
+    25% {
+        transform: translate(200px, 0);
+        background-color: red;
+        width: 70px;
+    }
+    50% {
+        transform: translate(200px, 200px);
+        background-color: yellow;
+        width: 90px;
+    }
+    75% {
+        transform: translate(0, 200px);
+        background-color: green;
+        width:110px;
+    }
+    100% {
+        transform: translate(0, 0);
+        background-color: aqua;
+        width: 130px;
+    }
+}
